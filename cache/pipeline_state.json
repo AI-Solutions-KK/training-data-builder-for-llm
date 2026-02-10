@@ -1,6 +1,6 @@
 {
   "pdf": "The Adventure of the Speckled Band.pdf",
-  "stage": "dataset_ready",
+  "stage": "evaluation_done",
   "method": "digital",
   "chunks": 71,
   "records": 71
