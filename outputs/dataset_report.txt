@@ -1,0 +1,42 @@
+DATASET QUALITY REPORT
+==================================================
+
+total_chunks:
+9
+
+total_records:
+9
+
+word_stats:
+{'min': 117, 'max': 178, 'mean': 164.56, 'median': 170}
+
+char_stats:
+{'min': 803, 'max': 1209, 'mean': 1079.56}
+
+short_chunks_under_80w:
+0
+
+duplicate_chunks:
+0
+
+vocab_size_estimate:
+482
+
+pair_label_balance:
+{1: 8, 0: 9}
+
+splits:
+{'train': 7, 'val': 1, 'test': 1}
+
+
+SAMPLE CHUNKS:
+--------------------------------------------------
+
+--- Sample 0 ---
+THE CONSTITUTION OF INDIA [As on May, 2022] PREFACE This is the fifth pocket size edition of the Constitution of India in the diglot form. In this edition, the text of the Constitution of India has been brought up-to-date by incorporating therein all the amendments up to the Constitution (One Hundred and Fifth Amendment) Act, 2021. The foot notes below the text indicate the Constitution Amendment 
+
+--- Sample 1 ---
+effect from. THE CONSTITUTION OF INDIA CONTENTS PREAMBLE, PARTI THE UNION AND ITS TERRITORY ARTICLES 1. Admission or establishment of new States. Sikkim to be associated with the Union.—Onmitted.] 3. Formation of new States and alteration of areas, boundaries or names of existing States. 4, Laws made under articles 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supp
+
+--- Sample 2 ---
+with or in derogation of the fundamental rights. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth. Equality of opportunity in matters of public employment. Right to Freedom Protection of certain rights regarding freedom of speech, etc. Protection in respect of conviction for offences. Protection of life and personal liberty. Protection against arrest and det

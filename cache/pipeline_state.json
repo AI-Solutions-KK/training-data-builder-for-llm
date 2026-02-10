@@ -1,0 +1,8 @@
+{
+  "stage": "evaluation_done",
+  "pdf": "constitution-sample.pdf",
+  "ocr_pages": 10,
+  "total_pages": 10,
+  "chunks": 9,
+  "records": 9
+}

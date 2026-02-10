@@ -1,0 +1,27 @@
+{
+  "total_chunks": 9,
+  "total_records": 9,
+  "word_stats": {
+    "min": 117,
+    "max": 178,
+    "mean": 164.56,
+    "median": 170
+  },
+  "char_stats": {
+    "min": 803,
+    "max": 1209,
+    "mean": 1079.56
+  },
+  "short_chunks_under_80w": 0,
+  "duplicate_chunks": 0,
+  "vocab_size_estimate": 482,
+  "pair_label_balance": {
+    "1": 8,
+    "0": 9
+  },
+  "splits": {
+    "train": 7,
+    "val": 1,
+    "test": 1
+  }
+}
