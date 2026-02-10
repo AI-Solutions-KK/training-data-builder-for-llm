@@ -2,16 +2,16 @@ DATASET QUALITY REPORT
 ==================================================
 
 total_chunks:
-9
+71
 
 total_records:
-9
+71
 
 word_stats:
-{'min': 117, 'max': 178, 'mean': 164.56, 'median': 170}
+{'min': 126, 'max': 229, 'mean': 163.31, 'median': 164}
 
 char_stats:
-{'min': 803, 'max': 1209, 'mean': 1079.56}
+{'min': 670, 'max': 1269, 'mean': 877.92}
 
 short_chunks_under_80w:
 0
@@ -20,23 +20,23 @@ duplicate_chunks:
 0
 
 vocab_size_estimate:
-482
+2718
 
 pair_label_balance:
-{1: 8, 0: 9}
+{1: 70, 0: 71}
 
 splits:
-{'train': 7, 'val': 1, 'test': 1}
+{'train': 56, 'val': 7, 'test': 8}
 
 
 SAMPLE CHUNKS:
 --------------------------------------------------
 
 --- Sample 0 ---
-THE CONSTITUTION OF INDIA [As on May, 2022] PREFACE This is the fifth pocket size edition of the Constitution of India in the diglot form. In this edition, the text of the Constitution of India has been brought up-to-date by incorporating therein all the amendments up to the Constitution (One Hundred and Fifth Amendment) Act, 2021. The foot notes below the text indicate the Constitution Amendment 
+On glancing over my notes of the seventy odd cases in which I have during the last eight years studied the methods of my friend Sherlock Holmes, I find many tragic, some comic, a large number merely strange, but none commonplace; for, working as he did rather for the love of his art than for the acquirement of wealth, he refused to associate himself with any investigation which did not tend toward
 
 --- Sample 1 ---
-effect from. THE CONSTITUTION OF INDIA CONTENTS PREAMBLE, PARTI THE UNION AND ITS TERRITORY ARTICLES 1. Admission or establishment of new States. Sikkim to be associated with the Union.—Onmitted.] 3. Formation of new States and alteration of areas, boundaries or names of existing States. 4, Laws made under articles 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supp
+secrecy was made at the time, from which I have only been freed during the last month by the untimely death of the lady to whom the pledge was given. It is perhaps as well that the facts should now come to light, for I have reasons to know that there are widespread rumours as to the death of Dr. Grimesby Roylott which tend to make the matter even more terrible than the truth. It was early in April
 
 --- Sample 2 ---
-with or in derogation of the fundamental rights. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth. Equality of opportunity in matters of public employment. Right to Freedom Protection of certain rights regarding freedom of speech, etc. Protection in respect of conviction for offences. Protection of life and personal liberty. Protection against arrest and det
+and perhaps just a little resentment, for I was myself regular in my habits. “Very sorry to knock you up, Watson,” said he, “but it’s the common lot this morning. Hudson has been knocked up, she retorted upon me, and I on you.” “What is it, then-a fire?” “No; a client. It seems that a young lady has arrived in a considerable state of excitement, who insists upon seeing me. Now, when young ladies w

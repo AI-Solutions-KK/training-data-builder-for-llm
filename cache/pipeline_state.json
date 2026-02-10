@@ -1,8 +1,7 @@
 {
-  "stage": "evaluation_done",
-  "pdf": "constitution-sample.pdf",
-  "ocr_pages": 10,
-  "total_pages": 10,
-  "chunks": 9,
-  "records": 9
+  "pdf": "The Adventure of the Speckled Band.pdf",
+  "stage": "dataset_ready",
+  "method": "digital",
+  "chunks": 71,
+  "records": 71
 }

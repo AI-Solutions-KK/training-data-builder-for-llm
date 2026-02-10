@@ -1,27 +1,27 @@
 {
-  "total_chunks": 9,
-  "total_records": 9,
+  "total_chunks": 71,
+  "total_records": 71,
   "word_stats": {
-    "min": 117,
-    "max": 178,
-    "mean": 164.56,
-    "median": 170
+    "min": 126,
+    "max": 229,
+    "mean": 163.31,
+    "median": 164
   },
   "char_stats": {
-    "min": 803,
-    "max": 1209,
-    "mean": 1079.56
+    "min": 670,
+    "max": 1269,
+    "mean": 877.92
   },
   "short_chunks_under_80w": 0,
   "duplicate_chunks": 0,
-  "vocab_size_estimate": 482,
+  "vocab_size_estimate": 2718,
   "pair_label_balance": {
-    "1": 8,
-    "0": 9
+    "1": 70,
+    "0": 71
   },
   "splits": {
-    "train": 7,
-    "val": 1,
-    "test": 1
+    "train": 56,
+    "val": 7,
+    "test": 8
   }
 }

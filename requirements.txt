@@ -33,6 +33,8 @@ jsonlines==4.0.0
 
 pdf2image
 pytesseract
+python-dotenv
+google-generativeai
 
 
 # ============================================================================
